@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leonardo movies</title>
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #CC99FF;
+      color: #1c1c1c;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px 18px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .movie-card:hover{
+        transform: translateY(-1px);
+
+    }
+
+    .movie-card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+      background-color: #ccc;
+    }
+
+    .img-tall {
+      aspect-ratio: 4 / 4.6;
+    }
+
+    
+    
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      }
+
+    .movie-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #000000;
+    }
+
+    .movie-year {
+      font-size: 0.55rem;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .poster-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="poster-grid">
+    
+          <article class="movie-card">
+        <img class="img-tall" src="MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg" alt="Inception">
+        <div class="title-row">
+          <h2 class="movie-title">Inception</h2>
+          <span class="movie-year">2010</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (3).jfif" alt="the departed">
+        <div class="title-row">
+          <h2 class="movie-title">The Departed</h2>
+          <span class="movie-year">2006</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMjIxMjgxNTk0MF5BMl5BanBnXkFtZTgwNjIyOTg2MDE@._V1_FMjpg_UX1000_.jpg" alt="The Wolf of Wall Street">
+        <div class="title-row">
+          <h2 class="movie-title">The Wolf of Wall Street</h2>
+          <span class="movie-year">2013</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (4).jfif" alt="The Revenant">
+        <div class="title-row">
+          <h2 class="movie-title">The Revenant</h2>
+          <span class="movie-year">2015</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="4455d96357fb041d1cf3c8a5264ed593.jpg" alt="Titanic">
+        <div class="title-row">
+          <h2 class="movie-title">Titanic</h2>
+          <span class="movie-year">1997</span>
+        </div>
+        </article>
+
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (6).jfif" alt="What's Eating Gilbert Grape">
+        <div class="title-row">
+          <h2 class="movie-title">What's Eating Gilbert Grape</h2>
+          <span class="movie-year">1993</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMjIyNTQ5NjQ1OV5BMl5BanBnXkFtZTcwODg1MDU4OA@@._V1_FMjpg_UX1000_.jpg" alt="Django Unchained">
+        <div class="title-row">
+          <h2 class="movie-title">Django Unchained</h2>
+          <span class="movie-year">2012</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="p3531967_p_v12_an.jpg" alt="Shutter Island">
+        <div class="title-row">
+          <h2 class="movie-title">Shutter Island</h2>
+          <span class="movie-year">2010</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="$_57.jfif" alt="Catch Me If You Can">
+        <div class="title-row">
+          <h2 class="movie-title">Catch Me If You Can</h2>
+          <span class="movie-year">2002</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMTkxNTk1ODcxNl5BMl5BanBnXkFtZTcwMDI1OTMzOQ@@._V1_FMjpg_UX1000_.jpg" alt="The Great Gatsby">
+        <div class="title-row">
+          <h2 class="movie-title">The Great Gatsby</h2>
+          <span class="movie-year">2013</span>
+        </div>
+        </article>
+  </main>
+
+</body>
+</html>

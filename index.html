@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-sle=1.0">
+    <title>My Fav actors</title>
+
+    <style>
+        * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        }
+
+        body {
+            background-color: #44a796;
+            font-family: sans-serif;
+            color: black;
+            padding: 64px 24px 80px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .page-container {
+            max-width: 1180px;
+            width: 100%;
+        }
+
+        .header {
+            margin-bottom: 42px;
+        }
+
+        .main-title {
+            font-family: Georgia;
+            font-size: clamp(46px, 6vw, 72px);
+            font-weight: 400;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+            color: #e6d39f;
+            margin-bottom: 18px;
+            text-align: center;
+        }
+
+        .subtitle {
+            font-size: 14.5px;
+            line-height: 1.65;
+            color:black;
+            max-width: 430px;
+            margin: 0 auto 28px;
+            text-align: center;
+        }
+
+        .actors-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            width: 100%;
+        }
+
+        .actor-card {
+            background-color: #355E58;
+            border: 1px solid rgb(0, 0, 0);
+            display: flex;
+            border-radius: 24px;
+            flex-direction: column;
+        }
+        .actor-card:hover{
+            transform: translateY(-3px);
+        }
+
+        .cover-wrapper {
+            background-color: #CFB97E;
+            height: 360px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 28px;
+            border-radius: 24px;
+            margin: 14px 14px 0;
+        }
+
+        .cover-wrapper img {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+        }
+
+        .card-body {
+            padding: 26px 28px 32px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .actor-name {
+            font-family: sans-serif;
+            font-size: 26px;
+            font-weight: 400;
+            color: black;
+            margin-bottom: 6px;
+            line-height: 1.2;
+        }
+
+        .description {
+            font-size: 13.5px;
+            line-height: 1.65;
+            color: grey;
+            margin-bottom: 24px;
+        }
+
+        @media (max-width: 960px) {
+            .actors-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 40px 18px 60px'
+            }
+
+            .actors-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        a {
+            text-decoration: none;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="page-container">
+        <header class="header">
+            <h1 class="main-title">My Fav Actors</h1>
+            <p class="subtitle">
+                My favourite actors with their movies and tv shows
+            </p>
+        </header>
+
+        <main class="actors-grid">
+
+            <a href="srk.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="725568e2d28899c2ec97de6a8be2b1e1.jpg" >
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">Shah Rukh Khan</h2>
+                    <div class="description">Indian actor</div>
+                </div>
+            </article>
+            </a>
+
+            <a href="leo.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="5023d6380549cae455578375db224f34.jpg" >
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">Leonardo DiCaprio</h2>
+                    <div class="description">American actor</div>
+                </div>
+            </article>
+            </a>
+            
+            <a href="johnny.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="1ccfdd1c9bbbc4cf948bac53f99424b9.jpg" >
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">Johnny Depp</h2>
+                    <div class="description">American actor</div>
+                </div>
+            </article>
+            </a>
+
+            <a href="salman.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="006db8536307e67889d37956aaea1f2a.jpg">
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">Salman Khan</h2>
+                    <div class="description">Indian actor</div>
+                </div>
+            </article>
+            </a>
+
+            <a href="eunwoo.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="9308128ab3a5e04f953391cf8ca25cbb.jpg" >
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">Cha Eun-woo</h2>
+                    <div class="description">Korean actor</div>
+                </div>
+            </article>
+            </a>
+
+            <a href="jackie.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="dd1e0d1c3031058b86e10542b0caaab0.jpg" >
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">Jackie Chan</h2>
+                    <div class="description">Chinese actor</div>
+                </div>
+            </article>
+            </a>
+
+            <a href="tom.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="6dedb32ee9bbf1784974937c80ab5170.jpg">
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">Tom Cruise</h2>
+                    <div class="description">American actor</div>
+                </div>
+            </article>
+            </a>
+
+            <a href="park.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="f442e976fcbb955d0b5db8e6ee770774.jpg" >
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">Park Bo-gum</h2>
+                    <div class="description">Korean actor</div>
+                </div>
+            </article>
+            </a>
+
+            <a href="so.html" target="_blank">
+            <article class="actor-card">
+                <div class="cover-wrapper">
+                    <img src="229c1ad62558393bc0964918bbd985cc.jpg" >
+                </div>
+
+                <div class="card-body">
+                    <h2 class="actor-name">So ji-sub</h2>
+                    <div class="description">Korean actor</div>
+                </div>
+            </article>
+            </a>
+        </main>
+
+    </div>
+</body>
+</html>

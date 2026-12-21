@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bo-gum movies</title>
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #996633;
+      color: #1c1c1c;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px 18px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .movie-card:hover{
+        transform: translateY(-1px);
+
+    }
+
+    .movie-card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+      background-color: #ccc;
+    }
+
+    .img-tall {
+      aspect-ratio: 4 / 4.6;
+    }
+
+    
+    
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      }
+
+    .movie-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #000000;
+    }
+
+    .movie-year {
+      font-size: 0.55rem;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .poster-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="poster-grid">
+    
+          <article class="movie-card">
+        <img class="img-tall" src="images (25).jfif" alt="When Life Gives You Tangerines">
+        <div class="title-row">
+          <h2 class="movie-title">When Life Gives You Tangerines</h2>
+          <span class="movie-year">2025</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (26).jfif" alt="Good Boy">
+        <div class="title-row">
+          <h2 class="movie-title">Good Boy</h2>
+          <span class="movie-year">2025</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (27).jfif" alt="Reply 1988">
+        <div class="title-row">
+          <h2 class="movie-title">Reply 1988</h2>
+          <span class="movie-year">2015</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="18bea3ce-f0ed-11ea-8f3b-07283e3f3bd8_image_hires_182456.webp" alt="Record of Youth">
+        <div class="title-row">
+          <h2 class="movie-title">Record of Youth</h2>
+          <span class="movie-year">2020</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="737961-encounter-2018-2-0-600-0-900-crop.jpg" alt="Encounter">
+        <div class="title-row">
+          <h2 class="movie-title">Encounter</h2>
+          <span class="movie-year">2018</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (28).jfif" alt="Love in the Moonlight">
+        <div class="title-row">
+          <h2 class="movie-title">Love in the Moonlight</h2>
+          <span class="movie-year">2016</span>
+        </div>
+        </article>
+
+
+
+        <article class="movie-card">
+        <img class="img-tall" src="a545e640c16da27a23c4526d4a0ffc30eac2702c2a9d029bba8d42f811de2a6d.jpg" alt="Wonderful Mama">
+        <div class="title-row">
+          <h2 class="movie-title">Wonderful Mama</h2>
+          <span class="movie-year">2013</span>
+        </div>
+        </article>
+  </main>
+</body>
+</html>

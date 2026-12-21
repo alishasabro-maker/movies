@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SRK movies</title>
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #CCCCFF;
+      color: #1c1c1c;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px 18px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .movie-card:hover{
+        transform: translateY(-1px);
+
+    }
+
+    .movie-card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+      background-color: #ccc;
+    }
+
+    .img-tall {
+      aspect-ratio: 4 / 4.6;
+    }
+
+    
+    
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      }
+
+    .movie-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #000000;
+    }
+
+    .movie-year {
+      font-size: 0.55rem;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .poster-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="poster-grid">
+    
+          <article class="movie-card">
+        <img class="img-tall" src="images.jfif" alt="Swades">
+        <div class="title-row">
+          <h2 class="movie-title">Swades</h2>
+          <span class="movie-year">2004</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BNDYzNDczNzE0MV5BMl5BanBnXkFtZTcwMzMzODc0MQ@@._V1_.jpg" alt="Dilwale Dulhania Le Jayenge">
+        <div class="title-row">
+          <h2 class="movie-title">Dilwale Dulhania Le Jayenge</h2>
+          <span class="movie-year">1995</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="81bhSF09NHL._AC_UF1000,1000_QL80_.jpg" alt="Kal Ho Naa Ho">
+        <div class="title-row">
+          <h2 class="movie-title">Kal Ho Naa Ho</h2>
+          <span class="movie-year">2003</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMDcwZDJhOGQtNWI5NS00MmI3LWFkYjMtNTY3OGUxMjgwMjZiXkEyXkFqcGc@._V1_.jpg" alt="main hun na">
+        <div class="title-row">
+          <h2 class="movie-title">Main hoon na</h2>
+          <span class="movie-year">2004</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="71jpneql5sL._UF894,1000_QL80_.webp" alt="kabhi khushi kabhi gum">
+        <div class="title-row">
+          <h2 class="movie-title">Kabhi khushi kabhi gham</h2>
+          <span class="movie-year">2001</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMTY0NjE0ODczMV5BMl5BanBnXkFtZTcwMDg1ODgzMQ@@._V1_.jpg" alt="devdas">
+        <div class="title-row">
+          <h2 class="movie-title">Devdas</h2>
+          <span class="movie-year">2002</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="p168383_p_v8_ae.jpg" alt="Chak De! India">
+        <div class="title-row">
+          <h2 class="movie-title">Chak De! India</h2>
+          <span class="movie-year">2007</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="p85655_p_v10_ab.jpg" alt="Veer-Zaara">
+        <div class="title-row">
+          <h2 class="movie-title">Veer-Zaara</h2>
+          <span class="movie-year">2004</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (1).jfif" alt="My Name Is Khan">
+        <div class="title-row">
+          <h2 class="movie-title">My Name Is Khan</h2>
+          <span class="movie-year">2010</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (2).jfif" alt="Darr">
+        <div class="title-row">
+          <h2 class="movie-title">Darr</h2>
+          <span class="movie-year">1993</span>
+        </div>
+        </article>
+  </main>
+
+</body>
+</html>

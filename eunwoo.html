@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eunwoo movies and tv shows</title>
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #CC996B;
+      color: #1c1c1c;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px 18px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .movie-card:hover{
+        transform: translateY(-1px);
+
+    }
+
+    .movie-card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+      background-color: #ccc;
+    }
+
+    .img-tall {
+      aspect-ratio: 4 / 4.6;
+    }
+
+    
+    
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      }
+
+    .movie-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #000000;
+    }
+
+    .movie-year {
+      font-size: 0.55rem;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .poster-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="poster-grid">
+    
+          <article class="movie-card">
+        <img class="img-tall" src="MV5BMGVlMTEyOTktYzVhZi00ZjRlLWJmYzktOTFlMGUzNjUzODU0XkEyXkFqcGc@._V1_.jpg" alt="The First Ride">
+        <div class="title-row">
+          <h2 class="movie-title">The First Ride</h2>
+          <span class="movie-year">2025</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (11).jfif" alt="Decibel">
+        <div class="title-row">
+          <h2 class="movie-title">Decibel</h2>
+          <span class="movie-year">2022</span>
+        </div>
+        </article>
+
+    
+        <article class="movie-card">
+        <img class="img-tall" src="true-beauty.avif" alt="True Beauty">
+        <div class="title-row">
+          <h2 class="movie-title">True Beauty</h2>
+          <span class="movie-year">2020</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BYmI4OWNhNWQtYmUxOC00NjJkLTg4YTQtMmU1Yzg5YzI4ZjYzXkEyXkFqcGc@._V1_.jpg" alt="Island">
+        <div class="title-row">
+          <h2 class="movie-title">Island</h2>
+          <span class="movie-year">2022-2023</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (13).jfif" alt="The Wonderfools">
+        <div class="title-row">
+          <h2 class="movie-title">The Wonderfools</h2>
+          <span class="movie-year">2026</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (14).jfif" alt="A Good Day to Be a Dog">
+        <div class="title-row">
+          <h2 class="movie-title">A Good Day to Be a Dog</h2>
+          <span class="movie-year">2023-2024</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (15).jfif" alt="Gangnam Beauty">
+        <div class="title-row">
+          <h2 class="movie-title">Gangnam Beauty</h2>
+          <span class="movie-year">2018</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (16).jfif" alt="Wonderful World">
+        <div class="title-row">
+          <h2 class="movie-title">Wonderful World</h2>
+          <span class="movie-year">2024</span>
+        </div>
+        </article>
+  </main>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jackie movies</title>
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #FFFF66;
+      color: #1c1c1c;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px 18px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .movie-card:hover{
+        transform: translateY(-1px);
+
+    }
+
+    .movie-card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+      background-color: #ccc;
+    }
+
+    .img-tall {
+      aspect-ratio: 4 / 4.6;
+    }
+
+    
+    
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      }
+
+    .movie-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #000000;
+    }
+
+    .movie-year {
+      font-size: 0.55rem;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .poster-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="poster-grid">
+    
+          <article class="movie-card">
+        <img class="img-tall" src="Jackie-Chans-Project-A.png" alt="Project A">
+        <div class="title-row">
+          <h2 class="movie-title">Project A</h2>
+          <span class="movie-year">1983</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="p9085_p_v8_ad.jpg" alt="Police Story">
+        <div class="title-row">
+          <h2 class="movie-title">Police Story</h2>
+          <span class="movie-year">1985</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BNzBlMGZlZTctODdmYi00N2ZkLThkYjItZDdiNTQzNWIxMjAzXkEyXkFqcGc@._V1_.jpg" alt="Drunken Master II">
+        <div class="title-row">
+          <h2 class="movie-title">Drunken Master II</h2>
+          <span class="movie-year">1994</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="997_DragonsForever_Catalog_V3_Approved.png" alt="Dragons Forever">
+        <div class="title-row">
+          <h2 class="movie-title">Dragons Forever</h2>
+          <span class="movie-year">1988</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMTg0MzQ3NTQ3OF5BMl5BanBnXkFtZTYwODg4MTQ5._V1_FMjpg_UX1000_.jpg" alt="Police Story 2">
+        <div class="title-row">
+          <h2 class="movie-title">Police Story 2</h2>
+          <span class="movie-year">1988</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="unnamed (1).jpg" alt="Armour of God">
+        <div class="title-row">
+          <h2 class="movie-title">Armour of God</h2>
+          <span class="movie-year">1986</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMTM1Mjk1NDQ3MF5BMl5BanBnXkFtZTYwMjcyNDI5._V1_.jpg" alt="Snake in the Eagle's Shadow">
+        <div class="title-row">
+          <h2 class="movie-title">Snake in the Eagle's Shadow</h2>
+          <span class="movie-year">1978</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMWQxNzQ3NGItYTc2Ni00ZjBiLTlhN2QtZTA2MDhkNmY5ZWVhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Wheels on Meals">
+        <div class="title-row">
+          <h2 class="movie-title">Wheels on Meals</h2>
+          <span class="movie-year">1984</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMTIxMDgyNDQzMl5BMl5BanBnXkFtZTYwNzg2NDg4._V1_.jpg" alt="Miracles: The Canton Godfather">
+        <div class="title-row">
+          <h2 class="movie-title">Miracles: The Canton Godfather</h2>
+          <span class="movie-year">1989</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="p7555_p_v10_af.jpg" alt="Dragon Lord">
+        <div class="title-row">
+          <h2 class="movie-title">Dragon Lord</h2>
+          <span class="movie-year">1982</span>
+        </div>
+        </article>
+  </main>
+</body>
+</html>

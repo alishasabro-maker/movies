@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>So ji-sub movies</title>
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #333366;
+      color: #1c1c1c;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px 18px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .movie-card:hover{
+        transform: translateY(-1px);
+
+    }
+
+    .movie-card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+      background-color: #ccc;
+    }
+
+    .img-tall {
+      aspect-ratio: 4 / 4.6;
+    }
+
+    
+    
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      }
+
+    .movie-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #000000;
+    }
+
+    .movie-year {
+      font-size: 0.55rem;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .poster-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="poster-grid">
+    
+          <article class="movie-card">
+        <img class="img-tall" src="jqx52fy5inch1.jpeg" alt="Agent Kim Reactivated">
+        <div class="title-row">
+          <h2 class="movie-title">Agent Kim Reactivated</h2>
+          <span class="movie-year">2026</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (30).jfif" alt="Mercy for None">
+        <div class="title-row">
+          <h2 class="movie-title">Mercy for None</h2>
+          <span class="movie-year">2025</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (31).jfif" alt="Master's Sun">
+        <div class="title-row">
+          <h2 class="movie-title">Master's Sun</h2>
+          <span class="movie-year">2013</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (32).jfif" alt="Oh My Venus">
+        <div class="title-row">
+          <h2 class="movie-title">Oh My Venus</h2>
+          <span class="movie-year">2015</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BMGJhYjI0NmUtODFiZS00ZGRlLWIxZDgtOTgzOGNiNDA4MGI0XkEyXkFqcGc@._V1_.jpg" alt="Doctor Lawyer">
+        <div class="title-row">
+          <h2 class="movie-title">Doctor Lawyer</h2>
+          <span class="movie-year">2022</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (33).jfif" alt="Phantom">
+        <div class="title-row">
+          <h2 class="movie-title">Phantom</h2>
+          <span class="movie-year">2012</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (34).jfif" alt="One Sunny Day">
+        <div class="title-row">
+          <h2 class="movie-title">One Sunny Day</h2>
+          <span class="movie-year">2014</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="ThousandYearsofLovePoster.jpg" alt="Thousand Years of Love">
+        <div class="title-row">
+          <h2 class="movie-title">Thousand Years of Love</h2>
+          <span class="movie-year">2003</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="unnamed (2).jpg" alt="Be with You">
+        <div class="title-row">
+          <h2 class="movie-title">Be with You</h2>
+          <span class="movie-year">2018</span>
+        </div>
+        </article>
+  </main>
+
+</body>
+</html>

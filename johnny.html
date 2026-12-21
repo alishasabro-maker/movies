@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Johnny movies</title>
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #999999;
+      color: #1c1c1c;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px 18px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .movie-card:hover{
+        transform: translateY(-1px);
+
+    }
+
+    .movie-card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+      background-color: #ccc;
+    }
+
+    .img-tall {
+      aspect-ratio: 4 / 4.6;
+    }
+
+    
+    
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      }
+
+    .movie-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #000000;
+    }
+
+    .movie-year {
+      font-size: 0.55rem;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .poster-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="poster-grid">
+    
+
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BNDhlMzEyNzItMTA5Mi00YWRhLThlNTktYTQyMTA0MDIyNDEyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Pirates of the Caribbean: The Curse of the Black Pearl">
+        <div class="title-row">
+          <h2 class="movie-title">Pirates of the Caribbean: The Curse of the Black Pearl</h2>
+          <span class="movie-year">2003</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (5).jfif" alt="Edward Scissorhands">
+        <div class="title-row">
+          <h2 class="movie-title">Edward Scissorhands</h2>
+          <span class="movie-year">1990</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (6).jfif" alt="What's Eating Gilbert Grape">
+        <div class="title-row">
+          <h2 class="movie-title">What's Eating Gilbert Grape</h2>
+          <span class="movie-year">1993</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="262691.jpg" alt="Ed Wood">
+        <div class="title-row">
+          <h2 class="movie-title">Ed Wood</h2>
+          <span class="movie-year">1994</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="193838_DONNIE BRASCO_1400x2100_English (US).jpg" alt="Donnie Brasco">
+        <div class="title-row">
+          <h2 class="movie-title">Donnie Brasco</h2>
+          <span class="movie-year">1997</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BZWIyODcyYzYtNTNhMy00MThjLTkxZDgtMTBiOWY3ODkxNzQ1XkEyXkFqcGc@._V1_.jpg" alt="Finding Neverland">
+        <div class="title-row">
+          <h2 class="movie-title">Finding Neverland</h2>
+          <span class="movie-year">2004</span>
+        </div>
+        </article>
+
+
+        <article class="movie-card">
+        <img class="img-tall" src="91RZMbnPpyL._AC_UF1000,1000_QL80_.jpg" alt="Fear and Loathing in Las Vegas">
+        <div class="title-row">
+          <h2 class="movie-title">Fear and Loathing in Las Vegas</h2>
+          <span class="movie-year">1998</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="9422acd37359e8c7cf0c5267abfec46a.jpg" alt="Blow">
+        <div class="title-row">
+          <h2 class="movie-title">Blow</h2>
+          <span class="movie-year">2001</span>
+        </div>
+        </article>
+  </main>
+
+</body>
+</html>

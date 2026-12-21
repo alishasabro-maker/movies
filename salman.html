@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>salman movies</title>
+  
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #FF6688;
+      color: #1c1c1c;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .poster-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px 18px;
+      max-width: 900px;
+      width: 100%;
+    }
+
+    .movie-card {
+      display: flex;
+      flex-direction: column;
+    }
+    .movie-card:hover{
+        transform: translateY(-1px);
+
+    }
+
+    .movie-card img {
+      width: 100%;
+      object-fit: cover;
+      display: block;
+      margin-bottom: 8px;
+      background-color: #ccc;
+    }
+
+    .img-tall {
+      aspect-ratio: 4 / 4.6;
+    }
+
+    
+    
+    .title-row {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      }
+
+    .movie-title {
+      font-family: 'Anton', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      line-height: 1.05;
+      color: #000000;
+    }
+
+    .movie-year {
+      font-size: 0.55rem;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    @media (max-width: 768px) {
+      .poster-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .poster-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="poster-grid">
+    
+          <article class="movie-card">
+        <img class="img-tall" src="MV5BYzVjMjZiNGUtZjZiNy00Yzg4LWEzYzYtMmI1NDg5NWNiNjUwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Bajrangi Bhaijaan">
+        <div class="title-row">
+          <h2 class="movie-title">Bajrangi Bhaijaan</h2>
+          <span class="movie-year">2015</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="4aa3059c17530ad7504a1273a99dfe8e9fd1cfc08b4d984ea4035e6620838522.jpg" alt="Andaz Apna Apna">
+        <div class="title-row">
+          <h2 class="movie-title">Andaz Apna Apna</h2>
+          <span class="movie-year">1994</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="Khamoshi_The_Musical_1996_film_poster.jpg" alt="Khamoshi the Musical">
+        <div class="title-row">
+          <h2 class="movie-title">Khamoshi the Musical</h2>
+          <span class="movie-year">1996</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="MV5BOWFmZDQ5N2EtZDIzZC00NDRlLTkwNjktN2Q5NDQ2YjE5MDQyXkEyXkFqcGc@._V1_.jpg" alt="Hum Aapke Hain Koun..!">
+        <div class="title-row">
+          <h2 class="movie-title">Hum Aapke Hain Koun</h2>
+          <span class="movie-year">1994</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="unnamed.jpg" alt="Hum Dil De Chuke Sanam">
+        <div class="title-row">
+          <h2 class="movie-title">Hum Dil De Chuke Sanam</h2>
+          <span class="movie-year">1999</span>
+        </div>
+        </article>
+
+        
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (8).jfif" alt="Maine Pyar Kiya">
+        <div class="title-row">
+          <h2 class="movie-title">Maine Pyar Kiya</h2>
+          <span class="movie-year">1989</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="57bff367ac1ffd39d3c6d6e94b69660c8caf7321ea5a2e54c2876fdc26afffa8.jpg" alt="Saajan">
+        <div class="title-row">
+          <h2 class="movie-title">Saajan</h2>
+          <span class="movie-year">1991</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (9).jfif" alt="Tere Naam">
+        <div class="title-row">
+          <h2 class="movie-title">Tere Naam</h2>
+          <span class="movie-year">2003</span>
+        </div>
+        </article>
+
+        <article class="movie-card">
+        <img class="img-tall" src="images (10).jfif" alt="Sultan">
+        <div class="title-row">
+          <h2 class="movie-title">Sultan</h2>
+          <span class="movie-year">2016</span>
+        </div>
+        </article>
+  </main>
+
+</body>
+</html>
