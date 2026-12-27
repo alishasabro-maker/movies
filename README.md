@@ -1,4 +1,4 @@
-# MOVIES
+# MOVIES NOTEBOOK
 This lists my 9 favorite actors and their movies.
 
 I have always written about my favorite actors in notebooks but somehow I would lose them, so I decided to save them somewhere that can never be lost and can be updated at any time without running out of pages.
